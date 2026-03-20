@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rubber Tracks | Terra Cut Supply</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script>tailwind.config = {content:["*"], theme:{extend:{colors:{accent:"#facc15"}}}}</script>
+</head>
+<body class="bg-zinc-950 text-white font-sans">
+
+<!-- Same NAV -->
+
+<header class="bg-zinc-900 py-20 text-center">
+  <h1 class="text-6xl font-bold mb-4">Rubber Tracks – All Makes & Models</h1>
+  <p class="text-2xl text-accent">In stock • Canada-wide shipping • Fits Bobcat, CAT, John Deere, Komatsu & more</p>
+</header>
+
+<div class="max-w-7xl mx-auto px-6 py-12">
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+    <!-- Example track products -->
+    <div class="bg-zinc-900 rounded-3xl overflow-hidden">
+      <img src="https://picsum.photos/id/160/600/400" class="w-full h-56 object-cover" alt="300x52.5 Rubber Tracks">
+      <div class="p-6">
+        <h4 class="font-bold">300×52.5×80 Rubber Tracks</h4>
+        <p class="text-accent">Bobcat • T300 series • In stock</p>
+        <button onclick="showQuoteModal()" class="mt-6 w-full bg-accent text-black py-4 rounded-2xl font-bold">Request Quote</button>
+      </div>
+    </div>
+    <!-- Add 3–4 more similar cards with different sizes -->
+  </div>
+</div>
+
+<footer>...</footer>
+<script>function showQuoteModal(){alert("Quote form...");}</script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop by Brand | Terra Cut Supply</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script>tailwind.config = {content:["*"], theme:{extend:{colors:{accent:"#facc15"}}}}</script>
+</head>
+<body class="bg-zinc-950 text-white font-sans">
+
+<!-- NAV -->
+<nav class="bg-black sticky top-0 z-50 border-b border-zinc-800">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <span class="text-3xl font-bold text-accent">TERRA CUT</span>
+      </div>
+      <div class="hidden md:flex gap-8 text-sm uppercase tracking-widest">
+        <a href="#" class="hover:text-accent">Shop All Parts</a>
+        <a href="#" class="hover:text-accent">Rubber Tracks</a>
+        <a href="#" class="hover:text-accent">By Brand</a>
+        <a href="#" class="hover:text-accent">By Machine</a>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="tel:1-800-561-5414" class="hidden md:flex items-center gap-2 text-accent font-medium"><i class="fa-solid fa-phone"></i> 1-800-561-5414</a>
+        <button onclick="showQuoteModal()" class="bg-accent hover:bg-yellow-400 text-black font-bold px-6 py-3 rounded-full text-sm">REQUEST QUOTE</button>
+      </div>
+    </div>
+  </nav>
+
+<header class="bg-zinc-900 py-16 text-center">
+  <h1 class="text-6xl font-bold">Shop Parts by Brand</h1>
+</header>
+
+<div class="max-w-7xl mx-auto px-6 py-12">
+  <div class="grid grid-cols-3 md:grid-cols-6 gap-6">
+    <!-- Same brand grid as homepage but bigger -->
+    <a href="brand-page.html" class="...">BOBCAT</a>
+    <!-- repeat all 6+ like above -->
+  </div>
+</div>
+
+<footer class="bg-black py-12 text-center">... (same)</footer>
+</body>
+</html>

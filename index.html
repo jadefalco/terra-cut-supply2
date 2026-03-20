@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terra Cut Supply | Heavy Equipment Parts Canada</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script>
+    tailwind.config = { content: ["*"], theme: { extend: { colors: { accent: '#facc15' } } } }
+  </script>
+</head>
+<body class="bg-zinc-950 text-white font-sans">
+
+<!-- NAV (copy this exact block into your other 4 files) -->
+<nav class="bg-black sticky top-0 z-50 border-b border-zinc-800">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <a href="index.html" class="flex items-center gap-3">
+      <span class="text-3xl font-bold text-accent">TERRA CUT</span>
+    </a>
+    <div class="hidden md:flex gap-8 text-sm uppercase tracking-widest">
+      <a href="index.html" class="hover:text-accent">Home</a>
+      <a href="brands.html" class="hover:text-accent">Shop by Brand</a>
+      <a href="rubber-tracks.html" class="hover:text-accent">Rubber Tracks</a>
+      <a href="excavator-parts.html" class="hover:text-accent">Shop by Machine</a>
+    </div>
+    <div class="flex items-center gap-6">
+      <a href="tel:1-800-561-5414" class="hidden md:flex items-center gap-2 text-accent font-medium"><i class="fa-solid fa-phone"></i> 1-800-561-5414</a>
+      <button onclick="showQuoteModal()" class="bg-accent hover:bg-yellow-400 text-black font-bold px-6 py-3 rounded-full text-sm">REQUEST QUOTE</button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SEARCH -->
+<header class="relative h-screen flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 bg-[url('images/rubber-track-hero.jpg')] bg-cover bg-center brightness-50"></div>  <div class="relative z-10 text-center max-w-4xl px-6">
+    <h1 class="text-6xl md:text-7xl font-bold tracking-tighter leading-none mb-4">
+      Find the Right Heavy Equipment Part — Fast
+    </h1>
+    <p class="text-2xl text-zinc-300 mb-10">Search by machine, brand, or part number • Rubber Tracks • Canada-Wide</p>
+    <div class="max-w-2xl mx-auto relative">
+      <input id="heroSearch" type="text" placeholder="Search your machine or part number (e.g. Bobcat S185, rubber track 300x52.5)" 
+             class="w-full bg-white text-black text-lg px-8 py-6 rounded-3xl focus:outline-none shadow-2xl">
+      <button onclick="performSearch()" class="absolute right-4 top-1/2 -translate-y-1/2 bg-accent hover:bg-yellow-400 text-black font-bold px-10 py-4 rounded-3xl">SEARCH</button>
+    </div>
+  </div>
+</header>
+
+<!-- SEARCH BY TYPE – Visual Cards -->
+<section class="py-20 bg-zinc-900">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-center mb-12">Search by Machine Type</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <a href="excavator-parts.html" class="group bg-zinc-950 border border-zinc-800 rounded-3xl overflow-hidden hover:border-accent transition-all hover:-translate-y-2"> 
+            <div class="h-40 bg-[url('images/excavator2.png')] bg-contain bg-center bg-no-repeat bg-zinc-100"></div>
+            <div class="p-6 text-center">
+              <h3 class="font-bold text-2xl">Excavator</h3>
+              <p class="text-accent text-sm">Tracks • Buckets • Wear Parts</p>
+            </div>
+          </a>
+          
+          <a href="brand-page.html" class="group bg-zinc-950 border border-zinc-800 rounded-3xl overflow-hidden hover:border-accent transition-all hover:-translate-y-2">
+            <div class="h-40 bg-[url('images/skid-steer2.png')] bg-contain bg-center bg-no-repeat bg-zinc-100"></div>
+            <div class="p-6 text-center">
+              <h3 class="font-bold text-2xl">Skid Steer</h3>
+              <p class="text-accent text-sm">Bobcat • Rubber Tracks</p>
+            </div>
+          </a>
+          
+          <a href="excavator-parts.html" class="group bg-zinc-950 border border-zinc-800 rounded-3xl overflow-hidden hover:border-accent transition-all hover:-translate-y-2">
+            <div class="h-40 bg-[url('images/backhoe2.png')] bg-contain bg-center bg-no-repeat bg-zinc-100"></div>
+            <div class="p-6 text-center">
+              <h3 class="font-bold text-2xl">Backhoe</h3>
+              <p class="text-accent text-sm">Teeth • Buckets</p>
+            </div>
+          </a>
+          
+          <a href="rubber-tracks.html" class="group bg-zinc-950 border border-zinc-800 rounded-3xl overflow-hidden hover:border-accent transition-all hover:-translate-y-2">
+            <div class="h-40 bg-[url('images/bulldozer2.png')] bg-contain bg-center bg-no-repeat bg-zinc-100"></div>
+            <div class="p-6 text-center">
+              <h3 class="font-bold text-2xl">Bulldozer</h3>
+              <p class="text-accent text-sm">Grouser • Tracks</p>
+            </div>
+          </a>
+          
+          <a href="excavator-parts.html" class="group bg-zinc-950 border border-zinc-800 rounded-3xl overflow-hidden hover:border-accent transition-all hover:-translate-y-2">
+            <div class="h-40 bg-[url('images/wheel-loader2.png')] bg-contain bg-center bg-no-repeat bg-zinc-100"></div>
+            <div class="p-6 text-center">
+              <h3 class="font-bold text-2xl">Wheel Loader</h3>
+              <p class="text-accent text-sm">Buckets • Edges</p>
+            </div>
+          </a>
+          
+          <a href="excavator-parts.html" class="group bg-zinc-950 border border-zinc-800 rounded-3xl overflow-hidden hover:border-accent transition-all hover:-translate-y-2">
+            <div class="h-40 bg-[url('images/grader2.png')] bg-contain bg-center bg-no-repeat bg-zinc-100"></div>
+            <div class="p-6 text-center">
+              <h3 class="font-bold text-2xl">Grader</h3>
+              <p class="text-accent text-sm">Blades • Wear Parts</p>
+            </div>
+          </a>
+          
+          <a href="excavator-parts.html" class="group bg-zinc-950 border border-zinc-800 rounded-3xl overflow-hidden hover:border-accent transition-all hover:-translate-y-2">
+            <div class="h-40 bg-[url('images/forklift2.png')] bg-contain bg-center bg-no-repeat bg-zinc-100"></div>
+            <div class="p-6 text-center">
+              <h3 class="font-bold text-2xl">Forklift</h3>
+              <p class="text-accent text-sm">Masts • Attachments</p>
+            </div>
+          </a>
+          
+          <a href="excavator-parts.html" class="group bg-zinc-950 border border-zinc-800 rounded-3xl overflow-hidden hover:border-accent transition-all hover:-translate-y-2">
+            <div class="h-40 bg-[url('images/roller2.png')] bg-contain bg-center bg-no-repeat bg-zinc-100"></div>
+            <div class="p-6 text-center">
+              <h3 class="font-bold text-2xl">Roller</h3>
+              <p class="text-accent text-sm">Drums • Compaction</p>
+            </div>
+          </a>
+    </div>
+  </div>
+</section>
+
+<!-- SEARCH PARTS BY BRAND -->
+<section class="py-20">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-center mb-12">Search Parts by Brand</h2>
+    <div class="grid grid-cols-3 md:grid-cols-6 gap-6">
+      <a href="brand-page.html" class="bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 rounded-2xl p-8 text-center transition">BOBCAT</a>
+      <a href="brand-page.html" class="bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 rounded-2xl p-8 text-center transition">CASE</a>
+      <a href="brand-page.html" class="bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 rounded-2xl p-8 text-center transition">CATERPILLAR</a>
+      <a href="brand-page.html" class="bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 rounded-2xl p-8 text-center transition">HITACHI</a>
+      <a href="brand-page.html" class="bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 rounded-2xl p-8 text-center transition">JOHN DEERE</a>
+      <a href="brand-page.html" class="bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 rounded-2xl p-8 text-center transition">KOMATSU</a>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PRODUCTS -->
+<section class="py-20 bg-zinc-900">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-center mb-12">Featured Parts</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+      <div class="bg-zinc-950 rounded-3xl overflow-hidden">
+        <img src="images/track-loader.jpg" class="w-full h-56 object-cover" loading="lazy" alt="Bolt-On Teeth">
+        <div class="p-6"><h4 class="font-bold">Bobcat Bolt-On Tooth Assemblies</h4><p class="text-sm text-zinc-400">Skid Steer</p><button onclick="showQuoteModal()" class="mt-4 w-full bg-accent text-black py-3 rounded-2xl font-bold">Request Quote</button></div>
+      </div>
+      <div class="bg-zinc-950 rounded-3xl overflow-hidden">
+        <img src="images/canadian-rubber-tracks_BZ-1.webp" class="w-full h-56 object-cover" loading="lazy" alt="Rubber Tracks">
+        <div class="p-6"><h4 class="font-bold">300x52.5 Rubber Tracks</h4><p class="text-sm text-accent">Bobcat • In Stock</p><button onclick="showQuoteModal()" class="mt-4 w-full bg-accent text-black py-3 rounded-2xl font-bold">Request Quote</button></div>
+      </div>
+      <!-- Add 2 more cards the same way if you want -->
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section class="py-16 border-t border-b border-zinc-800">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+    <div><div class="text-5xl font-bold text-accent">1992</div><p>Serving Canada Since</p></div>
+    <div><div class="text-5xl font-bold text-accent">10k+</div><p>Parts Available</p></div>
+    <div><div class="text-5xl font-bold text-accent">🇨🇦</div><p>Canada-Wide Shipping</p></div>
+    <div><div class="text-5xl font-bold text-accent">NEW / USED / RECON</div><p>All Conditions</p></div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="py-24 bg-black text-center">
+  <h2 class="text-5xl font-bold mb-6">Need Help Finding a Part?</h2>
+  <button onclick="showQuoteModal()" class="bg-accent text-black text-2xl font-bold px-16 py-6 rounded-3xl hover:scale-105 transition">REQUEST A QUOTE NOW</button>
+  <p class="mt-6 text-xl">Or call <a href="tel:1-800-561-5414" class="text-accent">1-800-561-5414</a> – Kelowna, BC</p>
+</section>
+
+<footer class="bg-zinc-950 py-12 text-center text-xs text-zinc-500">
+  Terra Cut Supply Ltd. • 155A Old Vernon Road, Kelowna, BC • © 1992–2026
+</footer>
+
+<script>
+function showQuoteModal(){ alert("Quote modal would open here (real form coming in full version)"); }
+function performSearch(){ window.location.href = "excavator-parts.html"; }
+</script>
+</body>
+</html>

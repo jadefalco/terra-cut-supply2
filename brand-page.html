@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bobcat Parts & Machines | Terra Cut Supply</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script>
+    tailwind.config = { content: ["*"], theme: { extend: { colors: { accent: '#facc15' } } } }
+  </script>
+</head>
+<body class="bg-zinc-950 text-white font-sans">
+
+<!-- NAV (same as homepage) -->
+<nav class="bg-black sticky top-0 z-50 border-b border-zinc-800">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <a href="index.html" class="flex items-center gap-3">
+      <span class="text-3xl font-bold text-accent">TERRA CUT</span>
+    </a>
+    <div class="flex items-center gap-6">
+      <a href="tel:1-800-561-5414" class="hidden md:flex items-center gap-2 text-accent font-medium"><i class="fa-solid fa-phone"></i> 1-800-561-5414</a>
+      <button onclick="showQuoteModal()" class="bg-accent hover:bg-yellow-400 text-black font-bold px-6 py-3 rounded-full text-sm">REQUEST QUOTE</button>
+    </div>
+  </div>
+</nav>
+
+<!-- BRAND HERO -->
+<header class="bg-zinc-900 py-16">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <h1 class="text-6xl font-bold mb-4">Bobcat Parts & Machines</h1>
+    <p class="text-2xl text-zinc-400">Skid Steers • Excavators • Loaders • Rubber Tracks & Wear Parts</p>
+  </div>
+</header>
+
+<!-- FILTERS -->
+<div class="max-w-7xl mx-auto px-6 py-8 flex flex-wrap gap-6 border-b border-zinc-800">
+  <div class="flex-1 min-w-[200px]">
+    <label class="text-xs uppercase tracking-widest text-zinc-500">Manufacturer</label>
+    <select class="w-full bg-zinc-900 border border-zinc-700 rounded-2xl px-6 py-4 text-lg">
+      <option>Bobcat (selected)</option>
+    </select>
+  </div>
+  <div class="flex-1 min-w-[200px]">
+    <label class="text-xs uppercase tracking-widest text-zinc-500">Machine Model</label>
+    <select class="w-full bg-zinc-900 border border-zinc-700 rounded-2xl px-6 py-4 text-lg">
+      <option>All Models</option>
+      <option>S185</option>
+      <option>325</option>
+      <option>E10</option>
+      <option>331</option>
+      <!-- Add more from your real data later -->
+    </select>
+  </div>
+  <div class="flex-1 min-w-[200px]">
+    <label class="text-xs uppercase tracking-widest text-zinc-500">Part Type</label>
+    <select class="w-full bg-zinc-900 border border-zinc-700 rounded-2xl px-6 py-4 text-lg">
+      <option>All Parts</option>
+      <option>Rubber Tracks</option>
+      <option>Bolt-On Teeth</option>
+      <option>Bucket Assemblies</option>
+    </select>
+  </div>
+</div>
+
+<!-- PRODUCT GRID (real examples from your site) -->
+<div class="max-w-7xl mx-auto px-6 py-12">
+  <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+    <div class="bg-zinc-900 rounded-3xl overflow-hidden group">
+      <img src="https://picsum.photos/id/201/600/400" class="w-full h-56 object-cover" loading="lazy" alt="Bolt-On Tooth Assemblies">
+      <div class="p-6">
+        <h4 class="font-bold text-xl">Bolt-On Tooth Assemblies</h4>
+        <p class="text-sm text-zinc-400">Fits Bobcat Skid Steer & Backhoe</p>
+        <button onclick="showQuoteModal()" class="mt-6 w-full bg-accent text-black py-4 rounded-2xl font-bold">Request Quote</button>
+      </div>
+    </div>
+
+    <!-- Add more product cards here later from your real inventory -->
+    <!-- Example rubber track card -->
+    <div class="bg-zinc-900 rounded-3xl overflow-hidden group">
+      <img src="https://picsum.photos/id/160/600/400" class="w-full h-56 object-cover" loading="lazy" alt="Rubber Tracks">
+      <div class="p-6">
+        <h4 class="font-bold text-xl">300x52.5x80 Rubber Tracks</h4>
+        <p class="text-sm text-accent">In stock • Bobcat T300 series</p>
+        <button onclick="showQuoteModal()" class="mt-6 w-full bg-accent text-black py-4 rounded-2xl font-bold">Request Quote</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="bg-black py-12 text-center text-xs text-zinc-500">
+  Terra Cut Supply Ltd. • Kelowna, BC • Back to <a href="index.html" class="text-accent">Homepage</a>
+</footer>
+
+<script>
+function showQuoteModal() {
+  alert("Quote modal would open here — in production we’ll make it a real form");
+}
+</script>
+</body>
+</html>
